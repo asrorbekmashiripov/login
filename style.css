@@ -1,0 +1,62 @@
+body{
+    background-color: #301B52;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.form_container{
+    background-color: #F4F3F3;
+    border-radius: 20px;
+    border: 2px;
+    width: 240px;
+    justify-content: center;
+}
+
+h1{
+    text-align: center;
+    padding-top: 56px;
+}
+
+.m{
+    margin-top: 18px;
+    border-radius: 20px;
+}
+
+.n{
+    margin-top: 18px;
+    border-radius: 20px;
+}
+
+.m,.n{
+    justify-content: center;
+    padding: 15px;
+}
+
+.form_left{
+    margin-top: 43px;
+    margin-bottom: 69px;
+    margin-right: 16px;
+    border-radius: 20px;
+    padding: 12px;
+    width: 87;
+height: 26;
+border-radius: 20px;
+angle: 0 deg;
+opacity: 1;
+
+}
+
+.form_right{
+    border-radius: 20px;
+    padding: 12px;
+    width: 87;
+height: 26;
+border-radius: 20px;
+angle: 0 deg;
+opacity: 1;
+
+}
